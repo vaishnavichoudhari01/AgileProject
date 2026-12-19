@@ -31,14 +31,4 @@ increments of software instead of waiting until the end of the project.
 1. Early and continuous delivery:
    A food-delivery app first releases ordering and payment features, then adds ratings and offers.
 
-2. Responding to change:
-   A college event app adds a virtual-event feature after student feedback.
-
-3. Working software is the primary measure of progress:
-   A completed and tested student-login feature is considered progress even before the full system is ready.
-
-## Agile Frameworks
-- Scrum: Uses sprints, Daily Scrum, Sprint Review, and Retrospective.
-- Kanban: Uses a visual board to manage workflow.
-- Extreme Programming (XP): Focuses on testing, code quality, and frequent releases.
-- this is my login branch
+this is the new document file
