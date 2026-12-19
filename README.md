@@ -45,16 +45,7 @@ The team uses an Agile board with the following columns:
 - In Progress
 - Review
 - Done
-
-## How to Run the Project
-1. Clone the repository:
-   git clone https://github.com/your-username/Agile-Team-Project.git
-
-2. Install dependencies:
-   npm install
-
-3. Start the project:
-   npm start
+Here user stories branch
 
 4. Open the application in a browser:
    http://localhost:3000
