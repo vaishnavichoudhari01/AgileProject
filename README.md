@@ -49,3 +49,4 @@ The team uses an Agile board with the following columns:
 - Scrum: Uses sprints, Daily Scrum, Sprint Review, and Retrospective.
 - Kanban: Uses a visual board to manage workflow.
 - Extreme Programming (XP): Focuses on testing, code quality, and frequent releases.
+this is registration page
