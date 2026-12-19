@@ -37,14 +37,7 @@ Web Application
 - `feature/event-list`: Event listing feature development
 
 
-## Agile Board
-The team uses an Agile board with the following columns:
-- Backlog
-- To Do
-- In Progress
-- Review
-- Done
-
+THIS IS ABOUT THE REVIEW BRANCH NEW BRANCH ADDED
 ## Agile Frameworks
 - Scrum: Uses sprints, Daily Scrum, Sprint Review, and Retrospective.
 - Kanban: Uses a visual board to manage workflow.
