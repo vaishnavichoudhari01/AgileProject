@@ -35,6 +35,17 @@ Web Application
 - `main`: Stable and final code
 - `feature/login`: Login feature development
 - `feature/event-list`: Event listing feature development
+- `feature/event-registration`: Event registration feature development
+- `feature/admin-dashboard`: Admin management feature development
+
+## Agile Board
+The team uses an Agile board with the following columns:
+- Backlog
+- To Do
+- In Progress
+- Review
+- Done
+Here user stories branch
 
 
 THIS IS ABOUT THE REVIEW BRANCH NEW BRANCH ADDED
