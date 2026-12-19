@@ -12,7 +12,7 @@ The system allows students to view and register for cultural and sports events.
 Administrators can manage events, while faculty coordinators can monitor student participation.
 
 ## Team Members
-- Student A — Product Owner
+
 - Student B — Scrum Master
 - Student C — Developer
 - Student D — Developer / Tester
@@ -47,9 +47,10 @@ The team uses an Agile board with the following columns:
 - Done
 Here user stories branch
 
-4. Open the application in a browser:
-   http://localhost:3000
+
+THIS IS ABOUT THE REVIEW BRANCH NEW BRANCH ADDED
 ## Agile Frameworks
 - Scrum: Uses sprints, Daily Scrum, Sprint Review, and Retrospective.
 - Kanban: Uses a visual board to manage workflow.
 - Extreme Programming (XP): Focuses on testing, code quality, and frequent releases.
+- this is my login branch
